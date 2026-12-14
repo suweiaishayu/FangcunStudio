@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "方寸造物：交互式空间布置与方案编辑器"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "方寸造物"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "方寸造物"
+    }
+  ]
+}
