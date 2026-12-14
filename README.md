@@ -55,6 +55,7 @@ FangcunStudio
 │   └── pages/                         Index / NewSchemePage / EditorPage
 ├── entry/src/ohosTest/ets/test        24 条 hypium 单元测试
 ├── docs/软件需求说明书.md
+├── docs/软件需求说明书.docx
 ├── docs/测试运行记录.txt
 ├── docs/演示录屏.mp4
 └── docs/screenshots/                  运行截图
@@ -161,6 +162,7 @@ hdc shell aa test -b com.example.fangcunstudio -m entry_test -s unittest OpenHar
 
 ## 十、文档
 
-- [软件需求说明书](docs/软件需求说明书.md)
+- [软件需求说明书（Markdown）](docs/软件需求说明书.md)
+- [软件需求说明书（Word 版）](docs/软件需求说明书.docx)
 - [测试运行记录](docs/测试运行记录.txt)
 - [运行录屏](docs/演示录屏.mp4)
