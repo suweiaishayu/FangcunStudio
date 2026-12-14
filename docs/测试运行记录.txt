@@ -1,0 +1,492 @@
+方寸造物（Fangcun Studio）单元测试运行记录
+
+执行日期：2026-12-14
+运行设备：本地 Phone 模拟器（HarmonyOS 5.0.5 / API 17，1260 × 2720）
+开发环境：DevEco Studio 5.0.13.230，HarmonyOS SDK API 17（5.0.5.165），@ohos/hypium 1.0.18
+执行命令：hdc shell aa test -b com.example.fangcunstudio -m entry_test -s unittest OpenHarmonyTestRunner -s timeout 20000
+
+用例分类（共 24 条）：
+- 正常：11 条
+  T01_normal_overlap_detected、T04_normal_seed_schemes_are_valid、T05_normal_hit_test_returns_topmost、T06_normal_find_placement_avoids_existing、T08_normal_clamp_center_inside_no_clamp、T10_normal_scale_clamp_allows_intended、T13_normal_out_of_bounds_empty_for_valid_layout、T15_normal_history_undo、T16_normal_history_redo_and_clear、T18_normal_draft_json_round_trip、T24_normal_multiple_overlaps_counted
+- 边界：7 条
+  T02_boundary_touching_edges_not_overlap、T03_boundary_overlap_below_epsilon_ignored、T07_boundary_find_placement_when_full_falls_back_center、T09_boundary_clamp_center_to_edges、T11_boundary_scale_clamp_upper、T12_boundary_scale_clamp_lower、T14_boundary_out_of_bounds_detects
+- 异常：6 条
+  T17_exception_history_empty_returns_null、T19_exception_draft_bad_json_and_version、T20_exception_draft_unknown_plan、T21_exception_draft_out_of_bounds_item、T22_exception_invalid_item_fields、T23_exception_draft_too_many_items
+
+结果摘要：Tests run: 24, Failure: 0, Error: 0, Pass: 24, Ignore: 0；TestFinished-ResultCode: 0。
+
+==================== 原始执行输出 ====================
+﻿start ability successfully.
+
+OHOS_REPORT_SUM: 24
+OHOS_REPORT_STATUS: class=LayoutEngine
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T01_normal_overlap_detected
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=1
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T01_normal_overlap_detected
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T02_boundary_touching_edges_not_overlap
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=2
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T02_boundary_touching_edges_not_overlap
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T03_boundary_overlap_below_epsilon_ignored
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=3
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T03_boundary_overlap_below_epsilon_ignored
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T04_normal_seed_schemes_are_valid
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=4
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T04_normal_seed_schemes_are_valid
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T05_normal_hit_test_returns_topmost
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=5
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T05_normal_hit_test_returns_topmost
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T06_normal_find_placement_avoids_existing
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=6
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T06_normal_find_placement_avoids_existing
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T07_boundary_find_placement_when_full_falls_back_center
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=7
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T07_boundary_find_placement_when_full_falls_back_center
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T08_normal_clamp_center_inside_no_clamp
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=8
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T08_normal_clamp_center_inside_no_clamp
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T09_boundary_clamp_center_to_edges
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=9
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T09_boundary_clamp_center_to_edges
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T10_normal_scale_clamp_allows_intended
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=10
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T10_normal_scale_clamp_allows_intended
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T11_boundary_scale_clamp_upper
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=11
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T11_boundary_scale_clamp_upper
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T12_boundary_scale_clamp_lower
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=12
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T12_boundary_scale_clamp_lower
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T13_normal_out_of_bounds_empty_for_valid_layout
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=13
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T13_normal_out_of_bounds_empty_for_valid_layout
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T14_boundary_out_of_bounds_detects
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=14
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T14_boundary_out_of_bounds_detects
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T15_normal_history_undo
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=15
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T15_normal_history_undo
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=8
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T16_normal_history_redo_and_clear
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=16
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T16_normal_history_redo_and_clear
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T17_exception_history_empty_returns_null
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=17
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T17_exception_history_empty_returns_null
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T18_normal_draft_json_round_trip
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=18
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T18_normal_draft_json_round_trip
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=19
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T19_exception_draft_bad_json_and_version
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=19
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T19_exception_draft_bad_json_and_version
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=20
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T20_exception_draft_unknown_plan
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=20
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T20_exception_draft_unknown_plan
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=21
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T21_exception_draft_out_of_bounds_item
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=21
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T21_exception_draft_out_of_bounds_item
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=22
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T22_exception_invalid_item_fields
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=22
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T22_exception_invalid_item_fields
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=2
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=23
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T23_exception_draft_too_many_items
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=23
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T23_exception_draft_too_many_items
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=24
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T24_normal_multiple_overlaps_counted
+OHOS_REPORT_STATUS_CODE: 1
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: current=24
+OHOS_REPORT_STATUS: id=JS
+OHOS_REPORT_STATUS: numtests=24
+OHOS_REPORT_STATUS: stream=
+OHOS_REPORT_STATUS: test=T24_normal_multiple_overlaps_counted
+OHOS_REPORT_STATUS_CODE: 0
+OHOS_REPORT_STATUS: consuming=0
+
+
+OHOS_REPORT_STATUS: class=LayoutEngine
+OHOS_REPORT_STATUS: suiteconsuming=29
+
+
+OHOS_REPORT_RESULT: stream=Tests run: 24, Failure: 0, Error: 0, Pass: 24, Ignore: 0
+OHOS_REPORT_CODE: 0
+OHOS_REPORT_STATUS: taskconsuming=29
+
+TestFinished-ResultCode: 0
+TestFinished-ResultMsg: your test finished!!!
+user test finished.
+
