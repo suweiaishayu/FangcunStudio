@@ -30,6 +30,15 @@ struct EditorPage {
   private downX: number = 0;
   private downY: number = 0;
   private density: number = 3;
+  private pulseTimer: number = -1;
+  private pulseTick: number = 0;
+
+  aboutToDisappear(): void {
+    if (this.pulseTimer >= 0) {
+      clearInterval(this.pulseTimer);
+      this.pulseTimer = -1;
+    }
+  }
 
   aboutToAppear(): void {
     try {
@@ -109,7 +118,29 @@ struct EditorPage {
   private refresh(): void {
     this.rev = this.rev + 1;
     this.draw();
+    this.startSelectionPulse();
     this.showFeedback();
+  }
+
+  private startSelectionPulse(): void {
+    if (this.pulseTimer >= 0) {
+      clearInterval(this.pulseTimer);
+      this.pulseTimer = -1;
+    }
+    if (DesignStore.selectedItem() === null) {
+      this.pulseTick = 0;
+      return;
+    }
+    this.pulseTick = 1;
+    this.pulseTimer = setInterval(() => {
+      this.pulseTick = this.pulseTick + 1;
+      if (this.pulseTick > 16) {
+        clearInterval(this.pulseTimer);
+        this.pulseTimer = -1;
+        this.pulseTick = 0;
+      }
+      this.draw();
+    }, 55);
   }
 
   private editName(value: string): void {
@@ -422,23 +453,25 @@ struct EditorPage {
     this.roundRectPath(b.x, b.y, b.w, b.h, 6);
     this.ctx.stroke();
     this.ctx.setLineDash([]);
+    let pulse = this.pulseTick > 0 ? Math.sin((this.pulseTick / 16) * Math.PI) : 0;
+    let radius = 3.2 + pulse * 1.3;
     this.ctx.fillStyle = '#FFFFFF';
     this.ctx.strokeStyle = Theme.ORANGE;
     this.ctx.lineWidth = 1.7;
     this.ctx.beginPath();
-    this.ctx.arc(b.x, b.y, 3.2, 0, Math.PI * 2);
+    this.ctx.arc(b.x, b.y, radius, 0, Math.PI * 2);
     this.ctx.fill();
     this.ctx.stroke();
     this.ctx.beginPath();
-    this.ctx.arc(b.x + b.w, b.y, 3.2, 0, Math.PI * 2);
+    this.ctx.arc(b.x + b.w, b.y, radius, 0, Math.PI * 2);
     this.ctx.fill();
     this.ctx.stroke();
     this.ctx.beginPath();
-    this.ctx.arc(b.x, b.y + b.h, 3.2, 0, Math.PI * 2);
+    this.ctx.arc(b.x, b.y + b.h, radius, 0, Math.PI * 2);
     this.ctx.fill();
     this.ctx.stroke();
     this.ctx.beginPath();
-    this.ctx.arc(b.x + b.w, b.y + b.h, 3.2, 0, Math.PI * 2);
+    this.ctx.arc(b.x + b.w, b.y + b.h, radius, 0, Math.PI * 2);
     this.ctx.fill();
     this.ctx.stroke();
     this.ctx.restore();
@@ -664,6 +697,7 @@ struct EditorPage {
     DesignStore.selectAt(mx, my);
     this.rev = this.rev + 1;
     this.draw();
+    this.startSelectionPulse();
   }
 
   private startPan(): void {
@@ -735,6 +769,7 @@ struct EditorPage {
     DesignStore.endGesture();
     this.rev = this.rev + 1;
     this.draw();
+    this.startSelectionPulse();
     this.showFeedback();
   }
 
@@ -1051,6 +1086,7 @@ struct EditorPage {
         .justifyContent(FlexAlign.Center)
         .alignItems(HorizontalAlign.Center)
         .backgroundColor('#B31F2C37')
+        .transition(TransitionEffect.OPACITY.animation({ duration: 180, curve: Curve.EaseOut }))
       }
     }
     .width('100%')
